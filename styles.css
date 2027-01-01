@@ -1,4 +1,4 @@
-@import url('https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&family=Chakra+Petch:wght@600;700&family=Share+Tech+Mono&display=swap');
 
 :root {
   --bg: #080f1d;
@@ -108,3 +108,26 @@ a:focus-visible { outline: 2px solid var(--blue-bright); outline-offset: 3px; }
 .carousel-controls button:hover { border-color: var(--blue); }
 .carousel-controls button:focus-visible { outline: 2px solid var(--blue-bright); outline-offset: 3px; }
 @media (prefers-reduced-motion: reduce) { .carousel .project-card { transition: none; } }
+
+/* Cyberpunk theme: delete from this line down to restore the old look */
+:root { --bg: #0a0a0f; --surface: #12121b; --surface-2: #191925; --border: #34344a; --text: #ececf2; --muted: #a9a9bd; --blue: #fcee0a; --blue-bright: #00f0ff; --green: #00f0ff; --pink: #ff4d6d; --mono: "Share Tech Mono", Consolas, monospace; --display: "Chakra Petch", var(--sans); }
+body { background: var(--bg) repeating-linear-gradient(0deg, transparent 0 3px, rgba(0,240,255,.025) 3px 4px); }
+h1, h2, h3, .brand, .button { font-family: var(--display); letter-spacing: -.01em; }
+.site-header { background: var(--bg); border-bottom: 2px solid var(--blue); }
+.section-border, .site-footer { border-color: rgba(252,238,10,.25); }
+.status-dot { background: var(--pink); box-shadow: 0 0 12px var(--pink); }
+.button, .carousel-controls button, .tag-list span, .brand-mark { border-radius: 0; }
+.button, .carousel-controls button { clip-path: polygon(0 0, 100% 0, 100% calc(100% - 10px), calc(100% - 10px) 100%, 0 100%); }
+.button-primary { color: #0a0a0f; }
+.button-secondary { border-color: var(--blue-bright); color: var(--blue-bright); }
+.button:focus-visible, .carousel-controls button:focus-visible { outline-offset: -5px; outline-color: var(--pink); }
+.skill-card, .project-card, .learning-panel { border-radius: 0; background: var(--surface); border-left: 3px solid var(--blue-bright); clip-path: polygon(0 0, calc(100% - 22px) 0, 100% 22px, 100% 100%, 0 100%); }
+.carousel [data-pos="center"] { border-color: var(--blue); border-top-width: 3px; border-left-width: 6px; }
+.project-status { color: var(--pink); border: 1px solid var(--pink); padding: 1px 8px; }
+.tag-list span { background: #10262c; color: var(--blue-bright); }
+.hero-decoration { border-radius: 0; border-color: var(--blue-bright); background: var(--surface); box-shadow: 8px 8px 0 rgba(255,77,109,.35); }
+.terminal-top, .terminal-output { color: var(--muted); }
+.terminal-top i { background: var(--pink); }
+h1 { animation: glitch .7s steps(2, end) .4s 1; }
+@keyframes glitch { 0%, 100% { text-shadow: none; transform: none; } 20% { text-shadow: 4px 0 var(--pink), -4px 0 var(--blue-bright); transform: translateX(-3px); } 50% { text-shadow: -3px 0 var(--pink), 3px 0 var(--blue-bright); transform: translateX(3px); } 80% { text-shadow: 2px 0 var(--pink), -2px 0 var(--blue-bright); transform: none; } }
+@media (prefers-reduced-motion: reduce) { h1 { animation: none; } }
